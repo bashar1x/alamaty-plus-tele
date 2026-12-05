@@ -1,0 +1,913 @@
+{
+  "fileId": 3833,
+  "fileName": "س1 ـ مبادئ الفلسفه ـ علم الاجتماع.html",
+  "admin_info": {
+    "name": "بشار",
+    "description": "software developer / مطور برمجيات | 0985780023"
+  },
+  "university_id": "ALP",
+  "university": "حلب",
+  "college_id": "ART",
+  "college": "كلية الآداب والعلوم الإنسانية",
+  "branch": "علم الاجتماع",
+  "branch_id": "sociology",
+  "subject": "مبادئ الفلسفه",
+  "subjectID": "phil003",
+  "course_year": 1,
+  "course_semester": 1,
+  "studentsCount": 114,
+  "students": [
+    {
+      "unique_id": "v1:2620692:امل",
+      "student_id": "2620692",
+      "name": "امل الخلف السفراني",
+      "grade": 88,
+      "passed": true,
+      "rank": 1
+    },
+    {
+      "unique_id": "v1:4009:خالد",
+      "student_id": "4009",
+      "name": "خالد القادري",
+      "grade": 86,
+      "passed": true,
+      "rank": 2
+    },
+    {
+      "unique_id": "v1:11852:ساجده",
+      "student_id": "11852",
+      "name": "ساجدة عويس",
+      "grade": 86,
+      "passed": true,
+      "rank": 3
+    },
+    {
+      "unique_id": "v1:2617302:خديجه",
+      "student_id": "2617302",
+      "name": "خديجة ادريس",
+      "grade": 84,
+      "passed": true,
+      "rank": 4
+    },
+    {
+      "unique_id": "v1:2616930:سعاد",
+      "student_id": "2616930",
+      "name": "سعاد زيتون",
+      "grade": 82,
+      "passed": true,
+      "rank": 5
+    },
+    {
+      "unique_id": "v1:2616709:تسنيم",
+      "student_id": "2616709",
+      "name": "تسنيم ساعي",
+      "grade": 80,
+      "passed": true,
+      "rank": 6
+    },
+    {
+      "unique_id": "v1:12063:خديجه",
+      "student_id": "12063",
+      "name": "خديجة محمد اسماعيل",
+      "grade": 80,
+      "passed": true,
+      "rank": 7
+    },
+    {
+      "unique_id": "v1:5580:ختام",
+      "student_id": "5580",
+      "name": "ختام الفارس",
+      "grade": 78,
+      "passed": true,
+      "rank": 8
+    },
+    {
+      "unique_id": "v1:2603044:روان",
+      "student_id": "2603044",
+      "name": "روان خبازه",
+      "grade": 78,
+      "passed": true,
+      "rank": 9
+    },
+    {
+      "unique_id": "v1:1002:شذي",
+      "student_id": "1002",
+      "name": "شذى العتر",
+      "grade": 78,
+      "passed": true,
+      "rank": 10
+    },
+    {
+      "unique_id": "v1:2616258:جودي",
+      "student_id": "2616258",
+      "name": "جودي كردي رشوان",
+      "grade": 74,
+      "passed": true,
+      "rank": 11
+    },
+    {
+      "unique_id": "v1:11761:حسام",
+      "student_id": "11761",
+      "name": "حسام الدين هنو",
+      "grade": 74,
+      "passed": true,
+      "rank": 12
+    },
+    {
+      "unique_id": "v1:2605253:حلا",
+      "student_id": "2605253",
+      "name": "حلا الناشف",
+      "grade": 74,
+      "passed": true,
+      "rank": 13
+    },
+    {
+      "unique_id": "v1:11436:براءه",
+      "student_id": "11436",
+      "name": "براءة عيشة",
+      "grade": 72,
+      "passed": true,
+      "rank": 14
+    },
+    {
+      "unique_id": "v1:2620711:حوريه",
+      "student_id": "2620711",
+      "name": "حوريه العبو",
+      "grade": 72,
+      "passed": true,
+      "rank": 15
+    },
+    {
+      "unique_id": "v1:2615482:ايلاف",
+      "student_id": "2615482",
+      "name": "ايلاف غشيم",
+      "grade": 68,
+      "passed": true,
+      "rank": 16
+    },
+    {
+      "unique_id": "v1:11500:خالد",
+      "student_id": "11500",
+      "name": "خالد الخلف بن محمد",
+      "grade": 68,
+      "passed": true,
+      "rank": 17
+    },
+    {
+      "unique_id": "v1:2616209:راشد",
+      "student_id": "2616209",
+      "name": "راشد الحاج عبد",
+      "grade": 68,
+      "passed": true,
+      "rank": 18
+    },
+    {
+      "unique_id": "v1:2612013:سدره",
+      "student_id": "2612013",
+      "name": "سدرة سلو سليمان",
+      "grade": 68,
+      "passed": true,
+      "rank": 19
+    },
+    {
+      "unique_id": "v1:11867:بيان",
+      "student_id": "11867",
+      "name": "بيان الحسين بنت احمد",
+      "grade": 66,
+      "passed": true,
+      "rank": 20
+    },
+    {
+      "unique_id": "v1:3147:جيهان",
+      "student_id": "3147",
+      "name": "جيهان حنش",
+      "grade": 66,
+      "passed": true,
+      "rank": 21
+    },
+    {
+      "unique_id": "v1:2623125:دلال",
+      "student_id": "2623125",
+      "name": "دلال الحجي البين",
+      "grade": 66,
+      "passed": true,
+      "rank": 22
+    },
+    {
+      "unique_id": "v1:2604593:رغد",
+      "student_id": "2604593",
+      "name": "رغد قصير",
+      "grade": 64,
+      "passed": true,
+      "rank": 23
+    },
+    {
+      "unique_id": "v1:2623197:روجهلات",
+      "student_id": "2623197",
+      "name": "روجهلات حسن",
+      "grade": 64,
+      "passed": true,
+      "rank": 24
+    },
+    {
+      "unique_id": "v1:2606372:زكريا",
+      "student_id": "2606372",
+      "name": "زكريا الحاج حسين",
+      "grade": 64,
+      "passed": true,
+      "rank": 25
+    },
+    {
+      "unique_id": "v1:2622920:زهير",
+      "student_id": "2622920",
+      "name": "زهير المحمد",
+      "grade": 64,
+      "passed": true,
+      "rank": 26
+    },
+    {
+      "unique_id": "v1:10902:بتول",
+      "student_id": "10902",
+      "name": "بتول حاج حمدو",
+      "grade": 62,
+      "passed": true,
+      "rank": 27
+    },
+    {
+      "unique_id": "v1:2603586:تيما",
+      "student_id": "2603586",
+      "name": "تيما سهو",
+      "grade": 62,
+      "passed": true,
+      "rank": 28
+    },
+    {
+      "unique_id": "v1:2612316:سالي",
+      "student_id": "2612316",
+      "name": "سالي الاسعد",
+      "grade": 62,
+      "passed": true,
+      "rank": 29
+    },
+    {
+      "unique_id": "v1:11717:انجي",
+      "student_id": "11717",
+      "name": "انجي عيسى",
+      "grade": 60,
+      "passed": true,
+      "rank": 30
+    },
+    {
+      "unique_id": "v1:12098:ايه",
+      "student_id": "12098",
+      "name": "ايه الدياب",
+      "grade": 60,
+      "passed": true,
+      "rank": 31
+    },
+    {
+      "unique_id": "v1:2604517:حنين",
+      "student_id": "2604517",
+      "name": "حنين الجندي",
+      "grade": 60,
+      "passed": true,
+      "rank": 32
+    },
+    {
+      "unique_id": "v1:11530:سدره",
+      "student_id": "11530",
+      "name": "سدرة الكردي",
+      "grade": 60,
+      "passed": true,
+      "rank": 33
+    },
+    {
+      "unique_id": "v1:12174:ايمان",
+      "student_id": "12174",
+      "name": "ايمان جعوير",
+      "grade": 58,
+      "passed": true,
+      "rank": 34
+    },
+    {
+      "unique_id": "v1:7014:خلود",
+      "student_id": "7014",
+      "name": "خلود النجار",
+      "grade": 58,
+      "passed": true,
+      "rank": 35
+    },
+    {
+      "unique_id": "v1:2605761:ابراهيم",
+      "student_id": "2605761",
+      "name": "ابراهيم الابراهيم",
+      "grade": 56,
+      "passed": true,
+      "rank": 36
+    },
+    {
+      "unique_id": "v1:9781:بشري",
+      "student_id": "9781",
+      "name": "بشرى دور",
+      "grade": 56,
+      "passed": true,
+      "rank": 37
+    },
+    {
+      "unique_id": "v1:11628:خاتون",
+      "student_id": "11628",
+      "name": "خاتون حج عثمان",
+      "grade": 56,
+      "passed": true,
+      "rank": 38
+    },
+    {
+      "unique_id": "v1:11746:راما",
+      "student_id": "11746",
+      "name": "راما حايك بنت عبد الرحمن",
+      "grade": 56,
+      "passed": true,
+      "rank": 39
+    },
+    {
+      "unique_id": "v1:12015:ايهم",
+      "student_id": "12015",
+      "name": "ايهم حموي",
+      "grade": 54,
+      "passed": true,
+      "rank": 40
+    },
+    {
+      "unique_id": "v1:2607282:روان",
+      "student_id": "2607282",
+      "name": "روان قنبري",
+      "grade": 54,
+      "passed": true,
+      "rank": 41
+    },
+    {
+      "unique_id": "v1:11640:زكريا",
+      "student_id": "11640",
+      "name": "زكريا حفيان",
+      "grade": 54,
+      "passed": true,
+      "rank": 42
+    },
+    {
+      "unique_id": "v1:10812:شهد",
+      "student_id": "10812",
+      "name": "شهد العسل صاري",
+      "grade": 54,
+      "passed": true,
+      "rank": 43
+    },
+    {
+      "unique_id": "v1:11534:احمد",
+      "student_id": "11534",
+      "name": "احمد سيدو بن مصطفى",
+      "grade": 52,
+      "passed": true,
+      "rank": 44
+    },
+    {
+      "unique_id": "v1:9760:ايه",
+      "student_id": "9760",
+      "name": "ايه الابراهيم",
+      "grade": 52,
+      "passed": true,
+      "rank": 45
+    },
+    {
+      "unique_id": "v1:2604011:جودي",
+      "student_id": "2604011",
+      "name": "جودي خليل",
+      "grade": 52,
+      "passed": true,
+      "rank": 46
+    },
+    {
+      "unique_id": "v1:2607383:رغد",
+      "student_id": "2607383",
+      "name": "رغد عيدو",
+      "grade": 52,
+      "passed": true,
+      "rank": 47
+    },
+    {
+      "unique_id": "v1:11222:سيدره",
+      "student_id": "11222",
+      "name": "سيدره بابرقدار",
+      "grade": 52,
+      "passed": true,
+      "rank": 48
+    },
+    {
+      "unique_id": "v1:11511:شهد",
+      "student_id": "11511",
+      "name": "شهد ديري",
+      "grade": 52,
+      "passed": true,
+      "rank": 49
+    },
+    {
+      "unique_id": "v1:2607331:رهف",
+      "student_id": "2607331",
+      "name": "رهف الشويخ",
+      "grade": 50,
+      "passed": true,
+      "rank": 50
+    },
+    {
+      "unique_id": "v1:11532:احمد",
+      "student_id": "11532",
+      "name": "احمد خشان",
+      "grade": 46,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11043:توفيق",
+      "student_id": "11043",
+      "name": "توفيق العليان ابراهيم",
+      "grade": 42,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11093:جود",
+      "student_id": "11093",
+      "name": "جود ريشي",
+      "grade": 42,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11819:حسين",
+      "student_id": "11819",
+      "name": "حسين نحاس بن عبد الله",
+      "grade": 42,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2603724:سامر",
+      "student_id": "2603724",
+      "name": "سامر عبد اللطيف",
+      "grade": 42,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2615859:تسنيم",
+      "student_id": "2615859",
+      "name": "تسنيم جبس",
+      "grade": 30,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2621570:جني",
+      "student_id": "2621570",
+      "name": "جنى مجوز",
+      "grade": "صفر",
+      "passed": false
+    },
+    {
+      "unique_id": "v1:10946:حسين",
+      "student_id": "10946",
+      "name": "حسين العزيز",
+      "grade": 38,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11803:شهد",
+      "student_id": "11803",
+      "name": "شهد حمود",
+      "grade": "حجب",
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2605359:عايشه",
+      "student_id": "2605359",
+      "name": "عائشه العلي",
+      "grade": 80,
+      "passed": true,
+      "rank": 60
+    },
+    {
+      "unique_id": "v1:4552:هاجر",
+      "student_id": "4552",
+      "name": "هاجر الحاج جاسم",
+      "grade": 80,
+      "passed": true,
+      "rank": 61
+    },
+    {
+      "unique_id": "v1:2619757:هديل",
+      "student_id": "2619757",
+      "name": "هديل الحسان",
+      "grade": 80,
+      "passed": true,
+      "rank": 62
+    },
+    {
+      "unique_id": "v1:11059:وسيم",
+      "student_id": "11059",
+      "name": "وسيم المحمد العلي",
+      "grade": 80,
+      "passed": true,
+      "rank": 63
+    },
+    {
+      "unique_id": "v1:3640:فاطمه",
+      "student_id": "3640",
+      "name": "فاطمه مرشد",
+      "grade": 78,
+      "passed": true,
+      "rank": 64
+    },
+    {
+      "unique_id": "v1:11600:قمر",
+      "student_id": "11600",
+      "name": "قمر قاسم بنت محمد",
+      "grade": 78,
+      "passed": true,
+      "rank": 65
+    },
+    {
+      "unique_id": "v1:11775:محمد",
+      "student_id": "11775",
+      "name": "محمد محفل",
+      "grade": 78,
+      "passed": true,
+      "rank": 66
+    },
+    {
+      "unique_id": "v1:11952:محمود",
+      "student_id": "11952",
+      "name": "محمود الحلاق بن حمادي",
+      "grade": 76,
+      "passed": true,
+      "rank": 67
+    },
+    {
+      "unique_id": "v1:2620714:محمود",
+      "student_id": "2620714",
+      "name": "محمود الجلعط",
+      "grade": 74,
+      "passed": true,
+      "rank": 68
+    },
+    {
+      "unique_id": "v1:4826:عايشه",
+      "student_id": "4826",
+      "name": "عائشه الابراهيم بنت علي",
+      "grade": 72,
+      "passed": true,
+      "rank": 69
+    },
+    {
+      "unique_id": "v1:5153:عبدالقادر",
+      "student_id": "5153",
+      "name": "عبد القادر العلي بن حسن",
+      "grade": 72,
+      "passed": true,
+      "rank": 70
+    },
+    {
+      "unique_id": "v1:2620695:محمد",
+      "student_id": "2620695",
+      "name": "محمد عبد الكريم بن احمد",
+      "grade": 72,
+      "passed": true,
+      "rank": 71
+    },
+    {
+      "unique_id": "v1:12089:نغم",
+      "student_id": "12089",
+      "name": "نغم سيريس",
+      "grade": 72,
+      "passed": true,
+      "rank": 72
+    },
+    {
+      "unique_id": "v1:11802:نور",
+      "student_id": "11802",
+      "name": "نور حمندوش بنت ابراهيم",
+      "grade": 72,
+      "passed": true,
+      "rank": 73
+    },
+    {
+      "unique_id": "v1:2615104:ماجد",
+      "student_id": "2615104",
+      "name": "ماجد الجاسم",
+      "grade": 70,
+      "passed": true,
+      "rank": 74
+    },
+    {
+      "unique_id": "v1:11606:مرام",
+      "student_id": "11606",
+      "name": "مرام مكانسي",
+      "grade": 70,
+      "passed": true,
+      "rank": 75
+    },
+    {
+      "unique_id": "v1:11186:عايشه",
+      "student_id": "11186",
+      "name": "عائشه العسكر بنت عبدالرحمن",
+      "grade": 68,
+      "passed": true,
+      "rank": 76
+    },
+    {
+      "unique_id": "v1:3488:فاطمه",
+      "student_id": "3488",
+      "name": "فاطمه الشيخ",
+      "grade": 66,
+      "passed": true,
+      "rank": 77
+    },
+    {
+      "unique_id": "v1:2616299:مرام",
+      "student_id": "2616299",
+      "name": "مرام الحسين",
+      "grade": 66,
+      "passed": true,
+      "rank": 78
+    },
+    {
+      "unique_id": "v1:11636:نغم",
+      "student_id": "11636",
+      "name": "نغم عليشه",
+      "grade": 66,
+      "passed": true,
+      "rank": 79
+    },
+    {
+      "unique_id": "v1:12134:لما",
+      "student_id": "12134",
+      "name": "لما علوش ناصر",
+      "grade": 64,
+      "passed": true,
+      "rank": 80
+    },
+    {
+      "unique_id": "v1:4644:محمد",
+      "student_id": "4644",
+      "name": "محمد اياد العرسان",
+      "grade": 64,
+      "passed": true,
+      "rank": 81
+    },
+    {
+      "unique_id": "v1:11641:عبدالرزاق",
+      "student_id": "11641",
+      "name": "عبد الرزاق السليمان",
+      "grade": 62,
+      "passed": true,
+      "rank": 82
+    },
+    {
+      "unique_id": "v1:2612534:لانا",
+      "student_id": "2612534",
+      "name": "لانا كردي",
+      "grade": 62,
+      "passed": true,
+      "rank": 83
+    },
+    {
+      "unique_id": "v1:2615458:نهي",
+      "student_id": "2615458",
+      "name": "نهى كلزية",
+      "grade": 62,
+      "passed": true,
+      "rank": 84
+    },
+    {
+      "unique_id": "v1:11270:علي",
+      "student_id": "11270",
+      "name": "علي فرحه",
+      "grade": 60,
+      "passed": true,
+      "rank": 85
+    },
+    {
+      "unique_id": "v1:3529:علياء",
+      "student_id": "3529",
+      "name": "علياء الحوت",
+      "grade": 60,
+      "passed": true,
+      "rank": 86
+    },
+    {
+      "unique_id": "v1:11614:محمد",
+      "student_id": "11614",
+      "name": "محمد نور حمدان بن محمود",
+      "grade": 60,
+      "passed": true,
+      "rank": 87
+    },
+    {
+      "unique_id": "v1:2617330:ناديه",
+      "student_id": "2617330",
+      "name": "ناديه الدربي",
+      "grade": 60,
+      "passed": true,
+      "rank": 88
+    },
+    {
+      "unique_id": "v1:2603711:نور",
+      "student_id": "2603711",
+      "name": "نور الهدى بهيراتي",
+      "grade": 60,
+      "passed": true,
+      "rank": 89
+    },
+    {
+      "unique_id": "v1:12109:فاطمه",
+      "student_id": "12109",
+      "name": "فاطمة حجو",
+      "grade": 58,
+      "passed": true,
+      "rank": 90
+    },
+    {
+      "unique_id": "v1:2600770:محمد",
+      "student_id": "2600770",
+      "name": "محمد عمر",
+      "grade": 58,
+      "passed": true,
+      "rank": 91
+    },
+    {
+      "unique_id": "v1:2603630:محمد",
+      "student_id": "2603630",
+      "name": "محمد حميش",
+      "grade": 58,
+      "passed": true,
+      "rank": 92
+    },
+    {
+      "unique_id": "v1:12133:منذر",
+      "student_id": "12133",
+      "name": "منذر جباره",
+      "grade": 58,
+      "passed": true,
+      "rank": 93
+    },
+    {
+      "unique_id": "v1:11763:ميسم",
+      "student_id": "11763",
+      "name": "ميسم العمية",
+      "grade": 58,
+      "passed": true,
+      "rank": 94
+    },
+    {
+      "unique_id": "v1:2603617:عمر",
+      "student_id": "2603617",
+      "name": "عمر الحاجي",
+      "grade": 54,
+      "passed": true,
+      "rank": 95
+    },
+    {
+      "unique_id": "v1:11162:محمود",
+      "student_id": "11162",
+      "name": "محمود العيسى",
+      "grade": 54,
+      "passed": true,
+      "rank": 96
+    },
+    {
+      "unique_id": "v1:3602:نجاح",
+      "student_id": "3602",
+      "name": "نجاح حاجي علي",
+      "grade": 54,
+      "passed": true,
+      "rank": 97
+    },
+    {
+      "unique_id": "v1:11975:نور",
+      "student_id": "11975",
+      "name": "نور دولة",
+      "grade": 54,
+      "passed": true,
+      "rank": 98
+    },
+    {
+      "unique_id": "v1:11224:صلاح",
+      "student_id": "11224",
+      "name": "صلاح الدين مكناس",
+      "grade": 52,
+      "passed": true,
+      "rank": 99
+    },
+    {
+      "unique_id": "v1:11661:مومن",
+      "student_id": "11661",
+      "name": "مؤمن شيخ رجب",
+      "grade": 52,
+      "passed": true,
+      "rank": 100
+    },
+    {
+      "unique_id": "v1:12126:مريم",
+      "student_id": "12126",
+      "name": "مريم عزوز",
+      "grade": 52,
+      "passed": true,
+      "rank": 101
+    },
+    {
+      "unique_id": "v1:2600843:فيدان",
+      "student_id": "2600843",
+      "name": "فيدان باكير",
+      "grade": 50,
+      "passed": true,
+      "rank": 102
+    },
+    {
+      "unique_id": "v1:10154:نور",
+      "student_id": "10154",
+      "name": "نور العلي بنت مصطفى",
+      "grade": 50,
+      "passed": true,
+      "rank": 103
+    },
+    {
+      "unique_id": "v1:2605193:صباح",
+      "student_id": "2605193",
+      "name": "صباح صباهي",
+      "grade": 48,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2600411:قاسم",
+      "student_id": "2600411",
+      "name": "قاسم حمادين",
+      "grade": 48,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2618062:فاطمه",
+      "student_id": "2618062",
+      "name": "فاطمه السخني",
+      "grade": 46,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:10879:فاطمه",
+      "student_id": "10879",
+      "name": "فاطمه تامر التامر",
+      "grade": 46,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11712:قصي",
+      "student_id": "11712",
+      "name": "قصي دالي بصل",
+      "grade": 42,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:10377:قصي",
+      "student_id": "10377",
+      "name": "قصي الجاسم بن نوري",
+      "grade": 40,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11939:صالح",
+      "student_id": "11939",
+      "name": "صالح خليل بن خليل",
+      "grade": 36,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2614999:مدي",
+      "student_id": "2614999",
+      "name": "مدى حماده",
+      "grade": 36,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:11651:فاطمه",
+      "student_id": "11651",
+      "name": "فاطمة الزهراء بودقجي",
+      "grade": 34,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:2603919:عبدالخالق",
+      "student_id": "2603919",
+      "name": "عبد الخالق الحسني",
+      "grade": 32,
+      "passed": false
+    },
+    {
+      "unique_id": "v1:5193:ليلي",
+      "student_id": "5193",
+      "name": "ليلى شتو",
+      "grade": "صفر",
+      "passed": false
+    }
+  ]
+}

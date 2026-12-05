@@ -1,0 +1,178 @@
+[
+    {
+        "key": "ALP/ART/sociology/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "علم الاجتماع",
+        "branch_id": "sociology",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/geography/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "الجغرافية",
+        "branch_id": "geography",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/arabic/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "اللغة العربية",
+        "branch_id": "arabic",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/history/ctv1ondfltfuz2",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "التاريخ",
+        "branch_id": "history",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/english/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "اللغة الانكليزية",
+        "branch_id": "english",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/french/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "اللغة الفرنسية",
+        "branch_id": "french",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/philosophy/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "الفلسفة",
+        "branch_id": "philosophy",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/archaeological/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "الآثار",
+        "branch_id": "archaeological",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/persian/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "اللغة الفارسية",
+        "branch_id": "persian",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/ART/turkish/ctv1ondfltfuz",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الآداب والعلوم الإنسانية",
+        "college_id": "ART",
+        "branch": "اللغة التركية",
+        "branch_id": "turkish",
+        "study_years": 4,
+        "courses": []
+    },
+    {
+        "key": "ALP/CIV/general/zaidN34fdger7g",
+        "admin_info": {
+            "name": "بشار",
+            "description": "software developer / مطور برمجيات | 0985780023"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الهندسة المدنية",
+        "college_id": "CIV",
+        "study_years": 5,
+        "courses": []
+    },
+    {
+        "key": "ALP/MD/general/test1234567890",
+        "admin_info": {
+            "name": "none",
+            "description": "0985780023 لا شيء بعد"
+        },
+        "university": "حلب",
+        "university_id": "ALP",
+        "college": "كلية الطب",
+        "college_id": "MD",
+        "study_years": 6,
+        "courses": []
+    }
+]

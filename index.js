@@ -264,8 +264,14 @@ const buildConfirmKeyboard = () => ({
 // ============================================
 // تهيئة البوت (Webhook mode)
 // ============================================
-const bot = new TelegramBot(BOT_TOKEN, { polling: false });
 
+const bot = new TelegramBot(BOT_TOKEN, {
+  // polling: {
+  //   params: {
+  //     allowed_updates: ["message", "callback_query"], // any other update types
+  //   }
+  // }
+})
 // إعدادات Webhook
 const WEBHOOK_URL = process.env.WEBHOOK_URL;        // مثال: https://your-domain.com
 const WEBHOOK_PATH = process.env.WEBHOOK_PATH || `/telegram-webhook/${BOT_TOKEN}`;
@@ -469,7 +475,7 @@ bot.onText(/^\/start$/, async (msg) => {
   resetUserProgress(chatId);
 
   const welcome =
-    `👋 *أهلاً بك ${msg.from.first_name ?? ''}!*\n\n` +
+    `👋 **أهلاً بك ${msg.from.first_name ?? ''}!**\n\n` +
     `هذا البوت يساعدك على جلب علاماتك الجامعية بسهولة.\n\n` +
     `*خطوات الاستخدام:*\n` +
     `1️⃣ اضغط "📊  البحث عن العلامات"\n` +
@@ -569,6 +575,7 @@ bot.on('message', async (msg) => {
       https://alamaty-plus.expo.app/download`,
       {
         reply_markup: {
+          parse_mode: 'Markdown',
           inline_keyboard: [
             [{ text: "تحميل التطبيق", url: "https://alamaty-plus.expo.app/download" }]
           ]
@@ -764,6 +771,14 @@ export const chatMember = async (id) => {
 };
 
 
+import handleExtractStudents from './uploadGrades/handleExtractStudents.js';
+import handleUploadGrades from './uploadGrades/handleUploadGrades.js';
+import handleManualLinking from './uploadGrades/handleManualLinking.js';
+handleExtractStudents(bot);
+handleUploadGrades(bot);
+handleManualLinking(bot);
+
+
 // ============================================
 // معالجة الأخطاء العامة
 // ============================================
@@ -837,4 +852,5 @@ process.on('SIGINT', async () => {
   server.close();
   process.exit(0);
 });
+
 console.log('🤖 البوت يعمل الآن بوضع Polling...');
